@@ -1,1 +1,1 @@
-Welcome to the easy-car wiki!
+# EasyCar Wiki
