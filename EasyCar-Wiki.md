@@ -28,3 +28,17 @@ ratings about the car models they have purchased. These reviews are available fo
 # Class diagram
 
 ![class_diagram](class-diagram.png)
+
+
+# Style guide
+
+The code style for this project is managed automatically by `php PINT`. Once you have cloned the repository and installed
+all of the project's dependencies--check the [README](https://github.com/sebashack/easy-car/blob/main/README.md) for more
+information--`PINT` will be available and you should be able to use the `style.sh` script at the root of the project. This
+script has two usage modes:
+
+- `./style check` checks if the project's code abides by PINT's coding conventions. If there are any issues, PINT
+  will show a warning message without modifying any of the code.
+
+- `./style fix` fixes the code style which means that all of the files that don't comply with with PINT's coding conventions
+  will be edited.
