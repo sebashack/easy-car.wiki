@@ -27,7 +27,7 @@ ratings about the car models they have purchased. These reviews are available fo
 
 # Class diagram
 
-![class_diagram](class-diagram.png)
+![class_diagram](class-diagram-v1.png)
 
 
 # Style guide
