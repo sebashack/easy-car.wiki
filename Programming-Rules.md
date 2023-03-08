@@ -4,6 +4,8 @@ The following are the programming rules for this project:
 ## General rules
 
 - Add types for function arguments and return values wherever possible.
+- Functions and methos are in camel case.
+- All strings that are visible to users must use Laravel's lang feature. This applies to Controllers and Views.
 
 ## Route rules
 
@@ -29,6 +31,8 @@ The following are the programming rules for this project:
 - Do not perform `echo`, `dump` or `print` in Controllers.
 - Validations cannot be applied in Controllers. They must be defined for each Model.
 - Do not perform authentication logic in Controller. For that matter use a middleware `->middleware('auth', 'isAdmin')`.
+- When redirecting, use the `redirect()->route('foo.bar')` style.
+- Do not reuse a Controller, that is, never call another's controller method inside a Controller.
 
 ## View rules
 
