@@ -1,5 +1,7 @@
 # Logo
 
+![logo](Logo.png)
+
 # Project description
 
 EasyCar is a Web dealership that focuses on selling a wide variety of cars either brand new or second-hand. Our application
