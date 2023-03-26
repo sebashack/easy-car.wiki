@@ -30,3 +30,8 @@ ratings about the car models they have purchased. These reviews are available fo
 # Class diagram
 
 ![class_diagram](class-diagram-v4.png)
+
+
+# Architecture diagram
+
+![arch_diagram](arch-diagram-v1.png)
