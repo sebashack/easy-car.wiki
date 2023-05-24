@@ -60,7 +60,8 @@ The implementation has three components:
 - CSV class: https://github.com/sebashack/easy-car/blob/main/src/app/Util/SalesReportCsv.php
 - PDF class: https://github.com/sebashack/easy-car/blob/main/src/app/Util/SalesReportPdf.php
 
-## Car repair
+## Car Repair
+
 Users can search for garages to repair their cars.
 
 The implementation has two components:
@@ -69,11 +70,22 @@ The implementation has two components:
 - View component: https://github.com/sebashack/easy-car/blob/main/src/resources/views/map/index.blade.php
 
 ## API Available Cars
-External users can request for our available cars.
 
-The implementation has two components:
+External users can request our available cars.
+
+The implementation has three components:
 - Controller method section: https://github.com/sebashack/easy-car/blob/main/src/app/Http/Controllers/Api/CarApiController.php
 - CRUD method: https://github.com/sebashack/easy-car/blob/main/src/app/Models/Car.php#L204
 - Resource: https://github.com/sebashack/easy-car/blob/main/src/app/Http/Resources/CarResource.php
+
+## External allied products
+
+Users can visualize the products of one of our allies.
+
+The implementation has two components:
+- Controller method section: https://github.com/sebashack/easy-car/blob/main/src/app/Http/Controllers/AlliedProductController.php
+- View component: https://github.com/sebashack/easy-car/blob/main/src/resources/views/shoes/index.blade.php
+
+ 
 
 
