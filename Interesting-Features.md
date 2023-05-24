@@ -49,3 +49,31 @@ The implementation has two components:
 
 - Controller method: https://github.com/sebashack/easy-car/blob/main/src/app/Http/Controllers/OrderController.php#L121
 - PDF view: https://github.com/sebashack/easy-car/blob/main/src/resources/views/layouts/pdf.blade.php
+
+
+## PDF/CSV sales report
+Admin can download a pdf/csv report of all car sales.
+
+The implementation has three components:
+
+- Interface: https://github.com/sebashack/easy-car/blob/main/src/app/Interfaces/SalesReportGenerator.php
+- CSV class: https://github.com/sebashack/easy-car/blob/main/src/app/Util/SalesReportCsv.php
+- PDF class: https://github.com/sebashack/easy-car/blob/main/src/app/Util/SalesReportPdf.php
+
+## Car repair
+Users can search for garages to repair their cars.
+
+The implementation has two components:
+
+- Controller method: https://github.com/sebashack/easy-car/blob/main/src/app/Http/Controllers/CarRepairController.php
+- View component: https://github.com/sebashack/easy-car/blob/main/src/resources/views/map/index.blade.php
+
+## API Available Cars
+External users can request for our available cars.
+
+The implementation has two components:
+- Controller method section: https://github.com/sebashack/easy-car/blob/main/src/app/Http/Controllers/Api/CarApiController.php
+- CRUD method: https://github.com/sebashack/easy-car/blob/main/src/app/Models/Car.php#L204
+- Resource: https://github.com/sebashack/easy-car/blob/main/src/app/Http/Resources/CarResource.php
+
+
