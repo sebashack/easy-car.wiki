@@ -34,5 +34,5 @@ ratings about the car models they have purchased. These reviews are available fo
 
 # Architecture diagram
 
-[[![arch-diagram](https://github.com/sebashack/easy-car/assets/53619327/8197bfdc-8c2f-445f-88b9-88e199a4bd35)
+![arch-diagram](https://github.com/sebashack/easy-car/assets/53619327/774acaf6-b718-4bb9-a9fe-2fabaa8af453)
 
